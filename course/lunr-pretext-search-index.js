@@ -1900,67 +1900,67 @@ var ptx_lunr_docs = [
   "body": " The Momentum Operator   Recall, the momentum operator is .    The eigen problem here is , which is an example of a differential equation (more soon). We can verify that the eigenfunctions are , with eigenvalue .  We can't normalize these functions in the traditional sense, but we can delta function normalize them: . The last equality uses facts of dirac delta that are beyond the scope of our course, but we can use it to delta function normalize the eigenfunctions of the momentum operator. That is, when , so the delta function normalized eigenfunctions of are for .   "
 },
 {
-  "id": "DE-intro",
+  "id": "DE-intro-complete",
   "level": "1",
-  "url": "DE-intro.html",
+  "url": "DE-intro-complete.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Introduction to Differential Equations",
-  "body": " Introduction to Differential Equations    Motivation        First Examples   The following are all examples of differential equations.                                                               Vocabulary    Ordinary Differential Equation (ODE).      Partial Differential Equation (PDE).      Order.      (Spatial) Dimension.        Solutions.   A solution to a DE is any functions which satisfies the rules of the DE.      has solutions .       has solutions .       has solutions .        General vs. Specific Solutions   The solutions in the previous examples are general solutions . Without more information, this is the best we can do. The information needed for a specific solution typically comes in one of two forms:     Boundary Conditions.      Initial Conditions.      The number of conditions required is generally determined by        Examples: Specific Solutions   With boundary\/initial conditions, we can determine a specific solution from the general solution.      , .       , .      "
+  "title": "Introduction to Differential Equations (Complete)",
+  "body": " Introduction to Differential Equations (Complete)    Motivation       Schrödinger's equation has motivated most of the topics in our course, and this equation is an example of a differential equation. This is a very broad topic, but we'll work to understand some basics that will allow us to read and interpret several types of differential equations (DEs).     First Examples   The following are all examples of differential equations.          This could be a model for the velocity of an object at time .           This is a model for an object in free fall.           This models advection (transport) of a scalar quantity.           This is the one-dimensional heat equation.           This is the two-dimensional heat equation.           This is the wave equation.           This is the time-independent Schrödinger equation.           This is the time-dependent Schrödinger equation.        Vocabulary    Ordinary Differential Equation (ODE).    An ODE is a differential equation describing a function of a single variable.      Partial Differential Equation (PDE).    A PDE is a differential equation describing a function of multiple variables.      Order.    The order of a DE is the largest order derivative used in the DE.      (Spatial) Dimension.    The spatial dimension is the number of variables used to describe space.        Solutions.   A solution to a DE is any functions which satisfies the rules of the DE.      has solutions .    Verify that .       has solutions .    Note that and so that .       has solutions .    Verify that and so that .        General vs. Specific Solutions   The solutions in the previous examples are general solutions . Without more information, this is the best we can do. The information needed for a specific solution typically comes in one of two forms:     Boundary Conditions.    These specify solution behavior at boundary values determined by a spatial domain. For example, consider the 1D Heat equation whose solution function describes the temperature of a rod at position and time , for . Examples of boundary conditions would be    ( Dirichlet conditions )     ( Neumann conditions )     ( Periodic conditions )         Initial Conditions.    These specify solution behavior at a specified time, usually . For example, an initial condition for the 1D Heat equation might be .      The number of conditions required is generally determined by    the order associated to each variable in the DE. For example, the 1D wave equation is second order in both time and space, and so requires two boundary conditions (for the spatial order) and two initial conditions (for the time order).        Examples: Specific Solutions   With boundary\/initial conditions, we can determine a specific solution from the general solution.      , .    Using the initial condition, we can take the general solution and solve for . Then the specific solution is .       , .    We can use the initial data to solve for the coefficients and in the general solution. So the specific solution is .      "
 },
 {
-  "id": "DE-intro-2-1",
+  "id": "DE-intro-complete-2-1",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-2-1",
+  "url": "DE-intro-complete.html#DE-intro-complete-2-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "Motivation.",
-  "body": " Motivation      "
+  "body": " Motivation       Schrödinger's equation has motivated most of the topics in our course, and this equation is an example of a differential equation. This is a very broad topic, but we'll work to understand some basics that will allow us to read and interpret several types of differential equations (DEs).   "
 },
 {
-  "id": "DE-intro-2-2",
+  "id": "DE-intro-complete-2-2",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-2-2",
+  "url": "DE-intro-complete.html#DE-intro-complete-2-2",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "First Examples.",
-  "body": " First Examples   The following are all examples of differential equations.                                                           "
+  "body": " First Examples   The following are all examples of differential equations.          This could be a model for the velocity of an object at time .           This is a model for an object in free fall.           This models advection (transport) of a scalar quantity.           This is the one-dimensional heat equation.           This is the two-dimensional heat equation.           This is the wave equation.           This is the time-independent Schrödinger equation.           This is the time-dependent Schrödinger equation.    "
 },
 {
-  "id": "DE-intro-3-1",
+  "id": "DE-intro-complete-3-1",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-3-1",
+  "url": "DE-intro-complete.html#DE-intro-complete-3-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "Vocabulary.",
-  "body": " Vocabulary    Ordinary Differential Equation (ODE).      Partial Differential Equation (PDE).      Order.      (Spatial) Dimension.    "
+  "body": " Vocabulary    Ordinary Differential Equation (ODE).    An ODE is a differential equation describing a function of a single variable.      Partial Differential Equation (PDE).    A PDE is a differential equation describing a function of multiple variables.      Order.    The order of a DE is the largest order derivative used in the DE.      (Spatial) Dimension.    The spatial dimension is the number of variables used to describe space.    "
 },
 {
-  "id": "DE-intro-4-1",
+  "id": "DE-intro-complete-4-1",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-4-1",
+  "url": "DE-intro-complete.html#DE-intro-complete-4-1",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "Solutions..",
-  "body": " Solutions.   A solution to a DE is any functions which satisfies the rules of the DE.      has solutions .       has solutions .       has solutions .    "
+  "body": " Solutions.   A solution to a DE is any functions which satisfies the rules of the DE.      has solutions .    Verify that .       has solutions .    Note that and so that .       has solutions .    Verify that and so that .    "
 },
 {
-  "id": "DE-intro-5-1",
+  "id": "DE-intro-complete-5-1",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-5-1",
+  "url": "DE-intro-complete.html#DE-intro-complete-5-1",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "General vs. Specific Solutions.",
-  "body": " General vs. Specific Solutions   The solutions in the previous examples are general solutions . Without more information, this is the best we can do. The information needed for a specific solution typically comes in one of two forms:     Boundary Conditions.      Initial Conditions.      The number of conditions required is generally determined by    "
+  "body": " General vs. Specific Solutions   The solutions in the previous examples are general solutions . Without more information, this is the best we can do. The information needed for a specific solution typically comes in one of two forms:     Boundary Conditions.    These specify solution behavior at boundary values determined by a spatial domain. For example, consider the 1D Heat equation whose solution function describes the temperature of a rod at position and time , for . Examples of boundary conditions would be    ( Dirichlet conditions )     ( Neumann conditions )     ( Periodic conditions )         Initial Conditions.    These specify solution behavior at a specified time, usually . For example, an initial condition for the 1D Heat equation might be .      The number of conditions required is generally determined by    the order associated to each variable in the DE. For example, the 1D wave equation is second order in both time and space, and so requires two boundary conditions (for the spatial order) and two initial conditions (for the time order).    "
 },
 {
-  "id": "DE-intro-6-1",
+  "id": "DE-intro-complete-6-1",
   "level": "2",
-  "url": "DE-intro.html#DE-intro-6-1",
+  "url": "DE-intro-complete.html#DE-intro-complete-6-1",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "Examples: Specific Solutions.",
-  "body": " Examples: Specific Solutions   With boundary\/initial conditions, we can determine a specific solution from the general solution.      , .       , .    "
+  "body": " Examples: Specific Solutions   With boundary\/initial conditions, we can determine a specific solution from the general solution.      , .    Using the initial condition, we can take the general solution and solve for . Then the specific solution is .       , .    We can use the initial data to solve for the coefficients and in the general solution. So the specific solution is .    "
 },
 {
   "id": "ODE-solutions",
