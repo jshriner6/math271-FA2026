@@ -27,14 +27,23 @@
       </ul>
       In the first exercise, you'll also be able to visualize your final solution to verify it is reasonable.
     </p>
-    <p>This is an opportunity
-      to explore important concepts with others, explain your understanding, and ask questions. As such, these exercises should
-      be thought of as a starting point for exploration, and you should feel free to ask related questions or explore related ideas
-      if your interest is led somewhere else.
-    </p>
     <p>
-      You will be graded on effort and engagement during class time, not necessarily on completing every exercise. Guidelines
-      for working together may be provided in class.
+      These exercises are involved, and contain many important concepts we've discussed throughout the 
+      semester. Therefore, this lab will be worth twice a normal lab, and will be excluded from the labs that can be dropped
+      (if you have an excused absence, please discuss makeup options with me as soon as possible. 
+      We will spend two days in class on these exercises, and to receive full credit for this lab, your goal should be to
+      <ul>
+        <li>
+            <p>
+                Complete exercise 1 in full, and 
+            </p>
+        </li>
+        <li>
+            <p>
+                Complete exercise 2 at least through part (d).
+            </p>
+        </li>
+      </ul>
     </p>
   </introduction>
   
@@ -91,7 +100,7 @@
         <statement>
             <p>
                 Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them).
-                It will be useful to reference the <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html">important exmaples of orthogonal sets</url>.
+                It will be useful to reference the <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html">important examples of orthogonal sets</url>.
             </p>
         </statement>
     </task>
@@ -160,7 +169,7 @@
         <statement>
             <p>
                 Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them).
-                It will be useful to reference the <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html">important exmaples of orthogonal sets</url>.
+                It will be useful to reference the <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html#orthogonal-functions-complete-4-1">important examples of orthogonal sets</url>.
                 Then 
                 write your particular solution as a series solution.
             </p>

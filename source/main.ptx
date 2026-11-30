@@ -169,6 +169,11 @@
 <xi:include href="./notes/PDE-solutions.ptx"/> 
 <!--<xi:include href="./notes/PDE-solutions-complete.ptx"/>   -->
 
+<!-- WEEK 15 -->
+<xi:include href="./notes/fourier-series-intro.ptx"/> 
+<!--<xi:include href="./notes/fourier-series-intro-complete.ptx"/>  -->
+
+<xi:include href="./notes/final-review.ptx"/>
 
       <!-- etc. -->
 
@@ -210,7 +215,7 @@
 
       <xi:include href="./labs/lab14.ptx"/>
 
-     <!--  <xi:include href="./labs/lab15.ptx"/>-->
+     <xi:include href="./labs/lab15.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>

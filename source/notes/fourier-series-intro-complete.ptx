@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <worksheet margin="1in" bottom="1.25cm" xml:id="fourier-series-intro-complete">
+    <title>Fourier Series Introduction (Complete)</title>
+    <page>
+            <exercise workspace="2in">
+            <title>Motivation</title>
+                <statement>
+                    <p>
+                
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                        We've seen how to use the separation of variables method to find infinitely many solutions 
+                        to important PDEs. We'll now see how we can use these solutions together to find a single
+                        solution satisfying initial conditions.
+                    </p>
+                </solution>
+            </exercise>
+
+            <exercise workspace="2in">
+                <title>Superposition</title>
+                <statement>
+                    <p>
+                        If <m>u_1</m> and <m>u_2</m> are solutions to a <em>linear homogeneous equation</em>, then 
+                        so is any linear combination
+                        <md>
+                            u = 
+                        </md>
+                        
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                        <md>
+                            u= c_1 u_1 + c_2u_2
+                        </md>.
+                        
+                    </p>
+                </solution>
+                
+            </exercise>
+    </page>
+
+    <page>
+        <exercise workspace="10in">
+            <title>Application: Heat Equation</title>
+            <statement>
+                <p>
+                    We found that 
+                    <md>
+                        u_n(x,t) = e^{-k\left(\frac{n\pi}{L}\right)t} \cdot \sin\left(\frac{n\pi}{L}x\right)
+                    </md>
+                    were solutions to our heat equation example for <m>n= 1,2,3,\dots</m>
+                    
+                </p>
+                <p>
+                    Superposition (along with completeness in a Hilbert space) means
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <m>\displaystyle u(x,t) = \sum_{n=1}^\infty c_n u_n(x,t)</m> will also be a solution for any choice of 
+                    scalars <m>c_n</m>.
+                </p>
+                <p>
+                    A series solution of this form satisfies the PDE and the boundary conditions. If we plug in <m>t=0</m> to this
+                    general series solution, we get
+                    <md>
+                    \sum_{n=1}^\infty c_n \sin\left(\frac{n\pi}{L}x\right)
+                    </md>.
+                    The question now is, how many types of initial conditions can we represent this way? Perhaps surprisingly, a lot!
+                    The property that makes this work well is that <m>\left\{ \sin\left(\frac{n\pi}{L}x\right)\right\}</m> is an orthogonal 
+                    set of functions on <m>[0,L]</m>. The goal is now <q>Given an initial condition <m>f(x)</m>, find 
+                    scalars <m>c_n</m> such that <m>\displaystyle f(x) = \sum_{n=1}^\infty c_n \sin\left(\frac{n\pi}{L}x\right)</m> </q>.
+                </p>
+                <p>
+                    As an example to see how this is accomplished, let's compute <m>c_1</m>. If <m>c_n</m> exist so that
+                    <m>\displaystyle f(x) = \sum_{n=1}^\infty c_n \sin\left(\frac{n\pi}{L}x\right)</m>, then we'd still have equality
+                    if we multiply both sides by <m>\sin\left(\frac{\pi}{L}x\right)</m> and then integrate from <m>0</m> to <m>L</m>:
+                    <md>
+                        \int_0^L f(x)\cdot \sin\left(\frac{\pi}{L}x\right) \quad dx = \int_0^L \sum_{n=1}^\infty c_n \sin\left(\frac{n\pi}{L}x\right) \cdot \sin\left(\frac{\pi}{L}x\right) \quad dx
+                    </md>.
+                    Interchanging integration and summation on the right side, we get
+                    <md>
+                        <mrow>  \int_0^L f(x)\cdot \sin\left(\frac{\pi}{L}x\right) \quad dx \amp=  \sum_{n=1}^\infty \left( \int_0^L c_n \sin\left(\frac{n\pi}{L}x\right) \cdot \sin\left(\frac{\pi}{L}x\right) \quad dx \right)</mrow>
+                        <mrow> \amp=c_1 \int_0^L \sin^2\left(\frac{\pi}{L}x \right)  \quad dx</mrow>
+                        <mrow> \amp= c_1 L/2 </mrow>
+                    </md>
+                    Note that we used the orthogonality of this set of functions to get rid of the infinite sum. Now we can see that
+                    <md>c_1 = \frac{2}{L} \int_0^L f(x)\sin\left(\frac{\pi}{L}x\right) </md>, and in general,
+                    <md>
+                        c_n =  \frac{2}{L} \int_0^L f(x)\sin\left(\frac{n\pi}{L}x\right)
+                    </md>.
+                    
+                    
+                    
+                </p>
+            </solution>
+            
+        </exercise>
+    </page>
+
+    <page>
+        <exercise workspace="10in">
+            <title>Orthogonal Sets of Functions and Fourier Coefficients</title>
+            <statement>
+                <p>
+                    The <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html#orthogonal-functions-complete-4-1">important examples of orthogonal sets</url>
+                    are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to 
+                    <md>
+                        \begin{matrix}
+                            \amp \\
+                            \amp \\
+                            \amp
+                        \end{matrix}
+                    </md>
+                    
+                </p>
+                <p>
+                    See the <url href="https://www.desmos.com/calculator/gq1fjszmdh">Fourier Series Desmos interactive</url> from class for several examples.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    solve for Fourier coefficients. Look through the several examples in Desmos and connect the integral expressions used
+                    for coefficients with the integral values we computed for these functions as orthogonal sets.
+                </p>
+            </solution>
+        </exercise>
+    </page>
+
+
+
+
+
+       
+    </worksheet>

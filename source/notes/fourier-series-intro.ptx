@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <worksheet margin="1in" bottom="1.25cm" xml:id="fourier-series-intro">
+    <title>Fourier Series Introduction</title>
+    <page>
+            <exercise workspace="2in">
+            <title>Motivation</title>
+                <statement>
+                    <p>
+                
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise workspace="2in">
+                <title>Superposition</title>
+                <statement>
+                    <p>
+                        If <m>u_1</m> and <m>u_2</m> are solutions to a <em>linear homogeneous equation</em>, then 
+                        so is any linear combination
+                        <md>
+                            u = 
+                        </md>
+                        
+                    </p>
+                </statement>
+                
+            </exercise>
+    </page>
+
+    <page>
+        <exercise workspace="10in">
+            <title>Application: Heat Equation</title>
+            <statement>
+                <p>
+                    We found that 
+                    <md>
+                        u_n(x,t) = e^{-k\left(\frac{n\pi}{L}\right)t} \cdot \sin\left(\frac{n\pi}{L}x\right)
+                    </md>
+                    were solutions to our heat equation example for <m>n= 1,2,3,\dots</m>
+                    
+                </p>
+                <p>
+                    Superposition (along with completeness in a Hilbert space) means
+                </p>
+            </statement>
+            
+        </exercise>
+    </page>
+
+    <page>
+        <exercise workspace="10in">
+            <title>Orthogonal Sets of Functions and Fourier Coefficients</title>
+            <statement>
+                <p>
+                    The <url href="https://jshriner6.github.io/math271-FA2026/course/orthogonal-functions-complete.html#orthogonal-functions-complete-4-1">important examples of orthogonal sets</url>
+                    are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to 
+                    <md>
+                        \begin{matrix}
+                            \amp \\
+                            \amp \\
+                            \amp
+                        \end{matrix}
+                    </md>
+                    
+                </p>
+                <p>
+                    See the <url href="https://www.desmos.com/calculator/gq1fjszmdh">Fourier Series Desmos interactive</url> from class for several examples.
+                </p>
+            </statement>
+            
+        </exercise>
+    </page>
+
+
+
+
+
+       
+    </worksheet>
