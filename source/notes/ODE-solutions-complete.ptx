@@ -148,9 +148,9 @@
             </statement>
             <solution>
                 <p>
-                    In this case, <m>te^{r t}</m> is also a solution, so the general solution is
+                    In this case, <m>te^{r t}</m> is also a solution (verify it!), so the general solution is
                     <md>
-                        y(t) Ae^{r t} + Bte^{r t}
+                        y(t) = Ae^{r t} + Bte^{r t}
                     </md>.
                     
                 </p>
@@ -169,7 +169,7 @@
         </statement>
         <solution>
             <p>
-                The associated characteristic polynomial is <m>\lambda^2 + 16=0</m>, which has roots <m>\lambda = \pm 4i</m>. 
+                The associated characteristic polynomial is <m>r^2 + 16=0</m>, which has roots <m>r = \pm 4i</m>. 
                 So the general solution is 
                 <md>
                     y(t) = A \cos(4t) + B\sin(4t)

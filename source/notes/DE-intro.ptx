@@ -196,7 +196,7 @@
         <task workspace="2in">
             <statement>
                 <p>
-                    <m>\frac{d^2u}{dt^2}+ u =0</m>, <m>u(0) 3, u'(0) = -1</m>.
+                    <m>\frac{d^2u}{dt^2}+ u =0</m>, <m>u(0)= 3, u'(0) = -1</m>.
                 </p>
             </statement>
         </task>

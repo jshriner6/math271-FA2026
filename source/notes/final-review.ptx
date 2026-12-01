@@ -5,7 +5,7 @@
             <title>Final Review</title>
             <statement>
                 <p>
-                    The following conceptual questions are intended to help you review important ideas on the new material covered since midterm 2 (starting with <q>Matrices</q> through the end).
+                    The following conceptual questions are intended to help you review important ideas on the new material covered since midterm 2 (starting with <q>Matrices</q> through <q>Solution Methods to PDEs</q>).
                     You should use them, along with homework questions, lab questions, and class examples, to guide your studying and creation
                     of a single note sheet that can be used during the in-class final. Questions will be written so 
                     that a calculator is not needed. 
@@ -17,7 +17,95 @@
                     <ol>
                         <li>
                             <p>
-                             
+                             How is matrix arithmetic similar to arithmetic with real numbers? How is it different?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Describe examples of vector spaces whose set of vectors are matrices. Describe examples of 
+                                sets of matrices and scalars that do not form a vector space.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What types of solution sets to linear systems are there? How would you know how many solutions 
+                                there are to a linear system by looking at the RREF of a matrix?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                How can you view a matrix as a linear transformation? If given a <m>2 \times 2</m> matrix,
+                                how would you visualize that matrix as a linear transformation from <m>\R^2</m> to <m>\R^2</m>?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                How can you use matrices to change from one basis of <m>\R^2</m> to another?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Why are linear operators important in quantum mechanics? What are some examples of linear 
+                                operators in quantum mechanics? 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What does it mean for a linear operator to be self-adjoint, and why is this important 
+                                in quantum mechanics?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Why are eigenvalues and eigenvectors important in quantum mechanics?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What is the connection between viewing a <m>2 \times 2</m> matrix as a linear transformation, and 
+                                determining the eigenvalues/eigenvectors of that same matrix?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                How do you find eigenvalues and eigenvectors of any <m>2 \times 2</m> matrix?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                How do you diagonalize a matrix, and why is this useful?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What are eigenvalues and eigenfunctions of the position and momentum operators?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What is a differential equation, and why do we study them?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What is the difference between an ODE and PDE?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What is a solution to a differential equation?  What is the order of a differential equation, and how is 
+                                it connected to finding solutions?
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Describe the two solution methods for ODEs that are important to quantum mechanics.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Describe the main solution method for PDEs that is important to quantum mechanics. How 
+                                is it connected to the solution methods discussed for ODEs?
                             </p>
                         </li>
                     </ol>
