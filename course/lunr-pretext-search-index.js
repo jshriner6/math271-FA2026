@@ -1963,58 +1963,58 @@ var ptx_lunr_docs = [
   "body": " Examples: Specific Solutions   With boundary\/initial conditions, we can determine a specific solution from the general solution.      , .    Using the initial condition, we can take the general solution and solve for . Then the specific solution is .       , .    We can use the initial data to solve for the coefficients and in the general solution. So the specific solution is .    "
 },
 {
-  "id": "ODE-solutions",
+  "id": "ODE-solutions-complete",
   "level": "1",
-  "url": "ODE-solutions.html",
+  "url": "ODE-solutions-complete.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Solution Methods to ODEs",
-  "body": " Solution Methods to ODEs    Motivation        Separable ODEs   In calculus 1, you may have seen problems like .       Examples: Separable Equations                    Second-Order Linear with Constant Coefficients   A homogeneous second-order linear equation with constant coeefficients has the form . Solutions to this ODE are found by determining the roots of the characteristic polynomial :        Two distinct real roots .      Two complex conjugate roots, , .      One repeated real root .        Example: Solving a Second Order Initial Value Problem   Solve .     "
+  "title": "Solution Methods to ODEs (Complete)",
+  "body": " Solution Methods to ODEs (Complete)    Motivation       While solving ODEs is a complex task, there are two classes of ODEs that are particularly important for us. We'll outline these specific cases and how to approach them so we can use their solutions in the near future.     Separable ODEs   In calculus 1, you may have seen problems like .    This is an example of a separable ODE . The general form of a separable ODE is , and we can attempt to solve them by re-writing the equation as . If we can solve both integrals, then we have an (implicit) description of the solution function .       Examples: Separable Equations                        Note that an initial condition is needed to determine , as well as whether we use the positive or negative version of the solution. See Desmos for a visual.        Second-Order Linear with Constant Coefficients   A homogeneous second-order linear equation with constant coeefficients has the form . Solutions to this ODE are found by determining the roots of the characteristic polynomial : . If is a root of this quadratic, then is a solution to the DE. There are 3 cases to form a general solution:     Two distinct real roots .           Two complex conjugate roots, , .     . Euler's formula can be used to obtain a real-valued general solution .      One repeated real root .    In this case, is also a solution (verify it!), so the general solution is .        Example: Solving a Second Order Initial Value Problem   Solve .    The associated characteristic polynomial is , which has roots . So the general solution is . Using the initial data, we can solve for , .     "
 },
 {
-  "id": "ODE-solutions-2-1",
+  "id": "ODE-solutions-complete-2-1",
   "level": "2",
-  "url": "ODE-solutions.html#ODE-solutions-2-1",
+  "url": "ODE-solutions-complete.html#ODE-solutions-complete-2-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "Motivation.",
-  "body": " Motivation      "
+  "body": " Motivation       While solving ODEs is a complex task, there are two classes of ODEs that are particularly important for us. We'll outline these specific cases and how to approach them so we can use their solutions in the near future.   "
 },
 {
-  "id": "ODE-solutions-2-2",
+  "id": "ODE-solutions-complete-2-2",
   "level": "2",
-  "url": "ODE-solutions.html#ODE-solutions-2-2",
+  "url": "ODE-solutions-complete.html#ODE-solutions-complete-2-2",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "Separable ODEs.",
-  "body": " Separable ODEs   In calculus 1, you may have seen problems like .   "
+  "body": " Separable ODEs   In calculus 1, you may have seen problems like .    This is an example of a separable ODE . The general form of a separable ODE is , and we can attempt to solve them by re-writing the equation as . If we can solve both integrals, then we have an (implicit) description of the solution function .   "
 },
 {
-  "id": "ODE-solutions-3-1",
+  "id": "ODE-solutions-complete-3-1",
   "level": "2",
-  "url": "ODE-solutions.html#ODE-solutions-3-1",
+  "url": "ODE-solutions-complete.html#ODE-solutions-complete-3-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "Examples: Separable Equations.",
-  "body": " Examples: Separable Equations                "
+  "body": " Examples: Separable Equations                        Note that an initial condition is needed to determine , as well as whether we use the positive or negative version of the solution. See Desmos for a visual.    "
 },
 {
-  "id": "ODE-solutions-4-1",
+  "id": "ODE-solutions-complete-4-1",
   "level": "2",
-  "url": "ODE-solutions.html#ODE-solutions-4-1",
+  "url": "ODE-solutions-complete.html#ODE-solutions-complete-4-1",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "Second-Order Linear with Constant Coefficients.",
-  "body": " Second-Order Linear with Constant Coefficients   A homogeneous second-order linear equation with constant coeefficients has the form . Solutions to this ODE are found by determining the roots of the characteristic polynomial :        Two distinct real roots .      Two complex conjugate roots, , .      One repeated real root .    "
+  "body": " Second-Order Linear with Constant Coefficients   A homogeneous second-order linear equation with constant coeefficients has the form . Solutions to this ODE are found by determining the roots of the characteristic polynomial : . If is a root of this quadratic, then is a solution to the DE. There are 3 cases to form a general solution:     Two distinct real roots .           Two complex conjugate roots, , .     . Euler's formula can be used to obtain a real-valued general solution .      One repeated real root .    In this case, is also a solution (verify it!), so the general solution is .    "
 },
 {
-  "id": "ODE-solutions-5-1",
+  "id": "ODE-solutions-complete-5-1",
   "level": "2",
-  "url": "ODE-solutions.html#ODE-solutions-5-1",
+  "url": "ODE-solutions-complete.html#ODE-solutions-complete-5-1",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "Example: Solving a Second Order Initial Value Problem.",
-  "body": " Example: Solving a Second Order Initial Value Problem   Solve .   "
+  "body": " Example: Solving a Second Order Initial Value Problem   Solve .    The associated characteristic polynomial is , which has roots . So the general solution is . Using the initial data, we can solve for , .   "
 },
 {
   "id": "PDE-solutions",
@@ -2051,6 +2051,69 @@ var ptx_lunr_docs = [
   "number": "3",
   "title": "Using Boundary\/Initial Conditions.",
   "body": " Using Boundary\/Initial Conditions   Consider the PDE with .   "
+},
+{
+  "id": "fourier-series-intro",
+  "level": "1",
+  "url": "fourier-series-intro.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Fourier Series Introduction",
+  "body": " Fourier Series Introduction    Motivation        Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination        Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means       Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.     "
+},
+{
+  "id": "fourier-series-intro-2-1",
+  "level": "2",
+  "url": "fourier-series-intro.html#fourier-series-intro-2-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Motivation.",
+  "body": " Motivation      "
+},
+{
+  "id": "fourier-series-intro-2-2",
+  "level": "2",
+  "url": "fourier-series-intro.html#fourier-series-intro-2-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Superposition.",
+  "body": " Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination    "
+},
+{
+  "id": "fourier-series-intro-3-1",
+  "level": "2",
+  "url": "fourier-series-intro.html#fourier-series-intro-3-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Application: Heat Equation.",
+  "body": " Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means   "
+},
+{
+  "id": "fourier-series-intro-4-1",
+  "level": "2",
+  "url": "fourier-series-intro.html#fourier-series-intro-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Orthogonal Sets of Functions and Fourier Coefficients.",
+  "body": " Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.   "
+},
+{
+  "id": "sec-final-rev",
+  "level": "1",
+  "url": "sec-final-rev.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Exam Concept Check",
+  "body": " Final Exam Concept Check   Final Review   The following conceptual questions are intended to help you review important ideas on the new material covered since midterm 2 (starting with Matrices through Solution Methods to PDEs ). You should use them, along with homework questions, lab questions, and class examples, to guide your studying and creation of a single note sheet that can be used during the in-class final. Questions will be written so that a calculator is not needed.  You are also encouraged to use previous review questions and midterms to help study for those portions of the final. Remember, doing well on all sections of the final will not only increase your final exam score, but can also potentially raise one or both of your midterm scores!   How is matrix arithmetic similar to arithmetic with real numbers? How is it different?    Describe examples of vector spaces whose set of vectors are matrices. Describe examples of sets of matrices and scalars that do not form a vector space.    What types of solution sets to linear systems are there? How would you know how many solutions there are to a linear system by looking at the RREF of a matrix?    How can you view a matrix as a linear transformation? If given a matrix, how would you visualize that matrix as a linear transformation from to ?    How can you use matrices to change from one basis of to another?    Why are linear operators important in quantum mechanics? What are some examples of linear operators in quantum mechanics?    What does it mean for a linear operator to be self-adjoint, and why is this important in quantum mechanics?    Why are eigenvalues and eigenvectors important in quantum mechanics?    What is the connection between viewing a matrix as a linear transformation, and determining the eigenvalues\/eigenvectors of that same matrix?    How do you find eigenvalues and eigenvectors of any matrix?    How do you diagonalize a matrix, and why is this useful?    What are eigenvalues and eigenfunctions of the position and momentum operators?    What is a differential equation, and why do we study them?    What is the difference between an ODE and PDE?    What is a solution to a differential equation? What is the order of a differential equation, and how is it connected to finding solutions?    Describe the two solution methods for ODEs that are important to quantum mechanics.    Describe the main solution method for PDEs that is important to quantum mechanics. How is it connected to the solution methods discussed for ODEs?       "
+},
+{
+  "id": "sec-final-rev-2",
+  "level": "2",
+  "url": "sec-final-rev.html#sec-final-rev-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Final Review.",
+  "body": " Final Review   The following conceptual questions are intended to help you review important ideas on the new material covered since midterm 2 (starting with Matrices through Solution Methods to PDEs ). You should use them, along with homework questions, lab questions, and class examples, to guide your studying and creation of a single note sheet that can be used during the in-class final. Questions will be written so that a calculator is not needed.  You are also encouraged to use previous review questions and midterms to help study for those portions of the final. Remember, doing well on all sections of the final will not only increase your final exam score, but can also potentially raise one or both of your midterm scores!   How is matrix arithmetic similar to arithmetic with real numbers? How is it different?    Describe examples of vector spaces whose set of vectors are matrices. Describe examples of sets of matrices and scalars that do not form a vector space.    What types of solution sets to linear systems are there? How would you know how many solutions there are to a linear system by looking at the RREF of a matrix?    How can you view a matrix as a linear transformation? If given a matrix, how would you visualize that matrix as a linear transformation from to ?    How can you use matrices to change from one basis of to another?    Why are linear operators important in quantum mechanics? What are some examples of linear operators in quantum mechanics?    What does it mean for a linear operator to be self-adjoint, and why is this important in quantum mechanics?    Why are eigenvalues and eigenvectors important in quantum mechanics?    What is the connection between viewing a matrix as a linear transformation, and determining the eigenvalues\/eigenvectors of that same matrix?    How do you find eigenvalues and eigenvectors of any matrix?    How do you diagonalize a matrix, and why is this useful?    What are eigenvalues and eigenfunctions of the position and momentum operators?    What is a differential equation, and why do we study them?    What is the difference between an ODE and PDE?    What is a solution to a differential equation? What is the order of a differential equation, and how is it connected to finding solutions?    Describe the two solution methods for ODEs that are important to quantum mechanics.    Describe the main solution method for PDEs that is important to quantum mechanics. How is it connected to the solution methods discussed for ODEs?      "
 },
 {
   "id": "lab1",
@@ -2447,6 +2510,33 @@ var ptx_lunr_docs = [
   "number": "3",
   "title": "",
   "body": "  Use the separation of variables method to transform each PDE below into two ODEs.                 "
+},
+{
+  "id": "lab15",
+  "level": "1",
+  "url": "lab15.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Lab 15",
+  "body": " Lab 15    This lab is intended to practice ideas related to solving partial differential equations. By the end, you'll have practiced   Using the separation of variables method to reduce the PDE to ODEs,    Solving ODE boundary value problems, and    Determining Fourier coefficients to satisfy an initial condition.   In the first exercise, you'll also be able to visualize your final solution to verify it is reasonable.  These exercises are involved, and contain many important concepts we've discussed throughout the semester. Therefore, this lab will be worth twice a normal lab, and will be excluded from the labs that can be dropped (if you have an excused absence, please discuss makeup options with me as soon as possible. We will spend two days in class on these exercises, and to receive full credit for this lab, your goal should be to   Complete exercise 1 in full, and    Complete exercise 2 at least through part (d).         Heat Equation   Follow the steps below to solve for , , and , .     Use separation of variables to get two ODEs.      Recognize the time ODE is separable, and write a general solution for it.      Use the boundary conditions for the PDE to establish boundary conditions for the space ODE. Then find all solutions to the space ODE.      Identify the infinitely many product solutions we now have. Use superposition to write the general solution (it will be a series solution).      Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them). It will be useful to reference the important examples of orthogonal sets .      Enter your Fourier series solution into Desmos and verify your solution is reasonable.        Schrödinger's Equation   Follow the steps below to solve for , , and , .     Use separation of variables to get two ODEs.      Recognize the time ODE is separable, and write a general solution for it.      Use the boundary conditions for the PDE to establish boundary conditions for the space ODE. Then find all (normalized) solutions to the space ODE.      Identify the infinitely many product solutions we now have. Use superposition to write the general solution (it will be a series solution).      Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them). It will be useful to reference the important examples of orthogonal sets . Then write your particular solution as a series solution.      "
+},
+{
+  "id": "lab15-3-1",
+  "level": "2",
+  "url": "lab15.html#lab15-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Heat Equation.",
+  "body": " Heat Equation   Follow the steps below to solve for , , and , .     Use separation of variables to get two ODEs.      Recognize the time ODE is separable, and write a general solution for it.      Use the boundary conditions for the PDE to establish boundary conditions for the space ODE. Then find all solutions to the space ODE.      Identify the infinitely many product solutions we now have. Use superposition to write the general solution (it will be a series solution).      Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them). It will be useful to reference the important examples of orthogonal sets .      Enter your Fourier series solution into Desmos and verify your solution is reasonable.    "
+},
+{
+  "id": "lab15-4-1",
+  "level": "2",
+  "url": "lab15.html#lab15-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Schrödinger’s Equation.",
+  "body": " Schrödinger's Equation   Follow the steps below to solve for , , and , .     Use separation of variables to get two ODEs.      Recognize the time ODE is separable, and write a general solution for it.      Use the boundary conditions for the PDE to establish boundary conditions for the space ODE. Then find all (normalized) solutions to the space ODE.      Identify the infinitely many product solutions we now have. Use superposition to write the general solution (it will be a series solution).      Use the initial condition to determine the Fourier coefficients in your general solution (do not simplify them). It will be useful to reference the important examples of orthogonal sets . Then write your particular solution as a series solution.    "
 },
 {
   "id": "homework-3",
