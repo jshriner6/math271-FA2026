@@ -185,9 +185,10 @@
                                             \varphi_n(x)= \sin\left(\frac{n \pi}{L} x\right) 
                                         </md>
                                         with associated eigenvalues <m>\lambda_n = \mu_n^2 = \left(\frac{n\pi}{L}\right)^2</m>. So our product
-                                        solutions to the PDE are
+                                        solutions to the PDE (using <m>\tau_n</m> and <m>\varphi_n</m> to represent our time and space solutions using
+                                        the eigenvalue <m>\lambda_n</m>) are
                                         <md>
-                                            u_n(x,t) = c_n \tau(t) \cdot \varphi(x) = c_n e^{-\left(\frac{n \pi}{L}\right)^2t} \sin\left(\frac{n \pi}{L} x\right)
+                                            u_n(x,t) = c_n \tau_n(t) \cdot \varphi_n(x) = c_n e^{-\left(\frac{n \pi}{L}\right)^2t} \sin\left(\frac{n \pi}{L} x\right)
                                         </md>,
                                          
                                          which satisfy the heat equation PDE and the boundary conditions. To get a specific 

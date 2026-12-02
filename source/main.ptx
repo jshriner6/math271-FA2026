@@ -166,8 +166,8 @@
 <!--<xi:include href="./notes/ODE-solutions.ptx"/>  -->
 <xi:include href="./notes/ODE-solutions-complete.ptx"/> 
 
-<xi:include href="./notes/PDE-solutions.ptx"/> 
-<!--<xi:include href="./notes/PDE-solutions-complete.ptx"/>   -->
+<!--<xi:include href="./notes/PDE-solutions.ptx"/>  -->
+<xi:include href="./notes/PDE-solutions-complete.ptx"/>  
 
 <!-- WEEK 15 -->
 <xi:include href="./notes/fourier-series-intro.ptx"/> 
