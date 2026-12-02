@@ -2017,40 +2017,40 @@ var ptx_lunr_docs = [
   "body": " Example: Solving a Second Order Initial Value Problem   Solve .    The associated characteristic polynomial is , which has roots . So the general solution is . Using the initial data, we can solve for , .   "
 },
 {
-  "id": "PDE-solutions",
+  "id": "PDE-solutions-complete",
   "level": "1",
-  "url": "PDE-solutions.html",
+  "url": "PDE-solutions-complete.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Solution Methods to PDEs",
-  "body": " Solution Methods to PDEs   Motivation        Separation of Variables   A common theme for solving PDEs is to do something to reduce it to multiple ODEs. This is what the method of separation of variables does, which we will illustrate with several examples.                          Using Boundary\/Initial Conditions   Consider the PDE with .    "
+  "title": "Solution Methods to PDEs (Complete)",
+  "body": " Solution Methods to PDEs (Complete)   Motivation       Like ODEs, solving PDEs is a complicated task. However, there is one method that helps in many cases, and is very relevant for the PDEs encountered in quantum mechanics.     Separation of Variables   A common theme for solving PDEs is to do something to reduce it to multiple ODEs. This is what the method of separation of variables does, which we will illustrate with several examples.          We start by assuming a solution form of .  With this assumption, we re-write the PDE as .  Now we can separate time and space variables to get the equation . Since and are distinct variables, the only way these expressions can equal is if they are both a constant. That is, .  Now we have to ODEs:   The time ODE .    The space ODE .     If we can solve each of the ODE's above, then we'll have a general product solution for the PDE of the form .           Assuming a product solution, this PDE becomes . Separating variable and setting equal to gives the two ODEs .           Call and . Then assuming a product solution we can re-write the PDE as . Separating variables and setting equal to give the two ODEs .      Using Boundary\/Initial Conditions   Consider the PDE with .    We saw that the separation of variables method for this PDE gave us two ODEs:   The time ODE .  This is separable, with solution . But for what values of is this a valid solution? We need the next ODE to find out.    The space ODE .  Now that we have boundary conditions for the PDE, we can use them to get boundary conditions for this ODE:   The characteristic equation for the second-order linear space ODE is , which means the characteristic roots are . The solution form depends on whether is negative, zero, or positive.  If or , the boundary conditions imply only a trivial solution for the space equation ( ; see in-class notes for details).  If , then the characteristic roots are . For notational convenience, define , so . Then the general solution is . The boundary condition forces , and forces . This can be true for ! In particular, when , for integers .  So we get infinitely many solutions (eigenfunctions) with associated eigenvalues . So our product solutions to the PDE (using and to represent our time and space solutions using the eigenvalue ) are , which satisfy the heat equation PDE and the boundary conditions. To get a specific solution, we must also satisfy the initial condition . But notice our general solutions , so we can satisfy all conditions by picking our particular solution to be . See Desmos for a visual of our solution.   We were somewhat lucky that the initial condition was easy to satisfy by picking just one of our product solutions. What if the initial condition is not so convenient? This is where Fourier series become useful, which we'll see the basics of next time.    "
 },
 {
-  "id": "PDE-solutions-2",
+  "id": "PDE-solutions-complete-2",
   "level": "2",
-  "url": "PDE-solutions.html#PDE-solutions-2",
+  "url": "PDE-solutions-complete.html#PDE-solutions-complete-2",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "Motivation.",
-  "body": " Motivation      "
+  "body": " Motivation       Like ODEs, solving PDEs is a complicated task. However, there is one method that helps in many cases, and is very relevant for the PDEs encountered in quantum mechanics.   "
 },
 {
-  "id": "PDE-solutions-3",
+  "id": "PDE-solutions-complete-3",
   "level": "2",
-  "url": "PDE-solutions.html#PDE-solutions-3",
+  "url": "PDE-solutions-complete.html#PDE-solutions-complete-3",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "Separation of Variables.",
-  "body": " Separation of Variables   A common theme for solving PDEs is to do something to reduce it to multiple ODEs. This is what the method of separation of variables does, which we will illustrate with several examples.                        "
+  "body": " Separation of Variables   A common theme for solving PDEs is to do something to reduce it to multiple ODEs. This is what the method of separation of variables does, which we will illustrate with several examples.          We start by assuming a solution form of .  With this assumption, we re-write the PDE as .  Now we can separate time and space variables to get the equation . Since and are distinct variables, the only way these expressions can equal is if they are both a constant. That is, .  Now we have to ODEs:   The time ODE .    The space ODE .     If we can solve each of the ODE's above, then we'll have a general product solution for the PDE of the form .           Assuming a product solution, this PDE becomes . Separating variable and setting equal to gives the two ODEs .           Call and . Then assuming a product solution we can re-write the PDE as . Separating variables and setting equal to give the two ODEs .    "
 },
 {
-  "id": "PDE-solutions-4",
+  "id": "PDE-solutions-complete-4",
   "level": "2",
-  "url": "PDE-solutions.html#PDE-solutions-4",
+  "url": "PDE-solutions-complete.html#PDE-solutions-complete-4",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "Using Boundary\/Initial Conditions.",
-  "body": " Using Boundary\/Initial Conditions   Consider the PDE with .   "
+  "body": " Using Boundary\/Initial Conditions   Consider the PDE with .    We saw that the separation of variables method for this PDE gave us two ODEs:   The time ODE .  This is separable, with solution . But for what values of is this a valid solution? We need the next ODE to find out.    The space ODE .  Now that we have boundary conditions for the PDE, we can use them to get boundary conditions for this ODE:   The characteristic equation for the second-order linear space ODE is , which means the characteristic roots are . The solution form depends on whether is negative, zero, or positive.  If or , the boundary conditions imply only a trivial solution for the space equation ( ; see in-class notes for details).  If , then the characteristic roots are . For notational convenience, define , so . Then the general solution is . The boundary condition forces , and forces . This can be true for ! In particular, when , for integers .  So we get infinitely many solutions (eigenfunctions) with associated eigenvalues . So our product solutions to the PDE (using and to represent our time and space solutions using the eigenvalue ) are , which satisfy the heat equation PDE and the boundary conditions. To get a specific solution, we must also satisfy the initial condition . But notice our general solutions , so we can satisfy all conditions by picking our particular solution to be . See Desmos for a visual of our solution.   We were somewhat lucky that the initial condition was easy to satisfy by picking just one of our product solutions. What if the initial condition is not so convenient? This is where Fourier series become useful, which we'll see the basics of next time.   "
 },
 {
   "id": "fourier-series-intro",
