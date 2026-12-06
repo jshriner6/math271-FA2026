@@ -213,8 +213,8 @@
                                     \int_{-L}^L \cos\left( \frac{n\pi}{L} x \right) \cos\left( \frac{m\pi}{L} x \right) \quad dx =
                                     \begin{cases}
                                     0 \amp \text{if } n \neq m \\
-                                    2L \amp \text{if } i =j =0 \\
-                                    L \amp \text{if } i = j \neq 0
+                                    2L \amp \text{if } n =m =0 \\
+                                    L \amp \text{if } n = m \neq 0
                                     \end{cases}
                                 </md>
                                 
@@ -232,8 +232,8 @@
                                     \int_{0}^L \cos\left( \frac{n\pi}{L} x \right) \cos\left( \frac{m\pi}{L} x \right) \quad dx =
                                     \begin{cases}
                                     0 \amp \text{if } n \neq m \\
-                                    L \amp \text{if } i =j =0 \\
-                                    L/2 \amp \text{if } i = j \neq 0
+                                    L \amp \text{if } n =m =0 \\
+                                    L/2 \amp \text{if } n = m \neq 0
                                     \end{cases}
                                 </md>
                                 
@@ -247,7 +247,7 @@
                                     \int_{-L}^L \sin\left( \frac{n\pi}{L} x \right) \sin\left( \frac{m\pi}{L} x \right) \quad dx =
                                     \begin{cases}
                                     0 \amp \text{if } n \neq m \\
-                                    L \amp \text{if } i =j 
+                                    L \amp \text{if } n =m 
                                     \end{cases}
                                 </md>
                                 
@@ -261,7 +261,7 @@
                                     \int_{0}^L \sin\left( \frac{n\pi}{L} x \right) \sin\left( \frac{m\pi}{L} x \right) \quad dx =
                                     \begin{cases}
                                     0 \amp \text{if } n \neq m \\
-                                    L/2 \amp \text{if } i =j 
+                                    L/2 \amp \text{if } n =m 
                                     \end{cases}
                                 </md>
                                 
