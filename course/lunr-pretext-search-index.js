@@ -2053,49 +2053,49 @@ var ptx_lunr_docs = [
   "body": " Using Boundary\/Initial Conditions   Consider the PDE with .    We saw that the separation of variables method for this PDE gave us two ODEs:   The time ODE .  This is separable, with solution . But for what values of is this a valid solution? We need the next ODE to find out.    The space ODE .  Now that we have boundary conditions for the PDE, we can use them to get boundary conditions for this ODE:   The characteristic equation for the second-order linear space ODE is , which means the characteristic roots are . The solution form depends on whether is negative, zero, or positive.  If or , the boundary conditions imply only a trivial solution for the space equation ( ; see in-class notes for details).  If , then the characteristic roots are . For notational convenience, define , so . Then the general solution is . The boundary condition forces , and forces . This can be true for ! In particular, when , for integers .  So we get infinitely many solutions (eigenfunctions) with associated eigenvalues . So our product solutions to the PDE (using and to represent our time and space solutions using the eigenvalue ) are , which satisfy the heat equation PDE and the boundary conditions. To get a specific solution, we must also satisfy the initial condition . But notice our general solutions , so we can satisfy all conditions by picking our particular solution to be . See Desmos for a visual of our solution.   We were somewhat lucky that the initial condition was easy to satisfy by picking just one of our product solutions. What if the initial condition is not so convenient? This is where Fourier series become useful, which we'll see the basics of next time.   "
 },
 {
-  "id": "fourier-series-intro",
+  "id": "fourier-series-intro-complete",
   "level": "1",
-  "url": "fourier-series-intro.html",
+  "url": "fourier-series-intro-complete.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Fourier Series Introduction",
-  "body": " Fourier Series Introduction    Motivation        Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination        Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means       Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.     "
+  "title": "Fourier Series Introduction (Complete)",
+  "body": " Fourier Series Introduction (Complete)    Motivation       We've seen how to use the separation of variables method to find infinitely many solutions to important PDEs. We'll now see how we can use these solutions together to find a single solution satisfying initial conditions.     Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination      .       Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means     will also be a solution for any choice of scalars .  A series solution of this form satisfies the PDE and the boundary conditions. If we plug in to this general series solution, we get . The question now is, how many types of initial conditions can we represent this way? Perhaps surprisingly, a lot! The property that makes this work well is that is an orthogonal set of functions on . The goal is now Given an initial condition , find scalars such that  .  As an example to see how this is accomplished, let's compute . If exist so that , then we'd still have equality if we multiply both sides by and then integrate from to : . Interchanging integration and summation on the right side, we get Note that we used the orthogonality of this set of functions to get rid of the infinite sum. Now we can see that , and in general, .       Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.    solve for Fourier coefficients. Look through the several examples in Desmos and connect the integral expressions used for coefficients with the integral values we computed for these functions as orthogonal sets.     "
 },
 {
-  "id": "fourier-series-intro-2-1",
+  "id": "fourier-series-intro-complete-2-1",
   "level": "2",
-  "url": "fourier-series-intro.html#fourier-series-intro-2-1",
+  "url": "fourier-series-intro-complete.html#fourier-series-intro-complete-2-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "Motivation.",
-  "body": " Motivation      "
+  "body": " Motivation       We've seen how to use the separation of variables method to find infinitely many solutions to important PDEs. We'll now see how we can use these solutions together to find a single solution satisfying initial conditions.   "
 },
 {
-  "id": "fourier-series-intro-2-2",
+  "id": "fourier-series-intro-complete-2-2",
   "level": "2",
-  "url": "fourier-series-intro.html#fourier-series-intro-2-2",
+  "url": "fourier-series-intro-complete.html#fourier-series-intro-complete-2-2",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "Superposition.",
-  "body": " Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination    "
+  "body": " Superposition   If and are solutions to a linear homogeneous equation , then so is any linear combination      .   "
 },
 {
-  "id": "fourier-series-intro-3-1",
+  "id": "fourier-series-intro-complete-3-1",
   "level": "2",
-  "url": "fourier-series-intro.html#fourier-series-intro-3-1",
+  "url": "fourier-series-intro-complete.html#fourier-series-intro-complete-3-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "Application: Heat Equation.",
-  "body": " Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means   "
+  "body": " Application: Heat Equation   We found that were solutions to our heat equation example for   Superposition (along with completeness in a Hilbert space) means     will also be a solution for any choice of scalars .  A series solution of this form satisfies the PDE and the boundary conditions. If we plug in to this general series solution, we get . The question now is, how many types of initial conditions can we represent this way? Perhaps surprisingly, a lot! The property that makes this work well is that is an orthogonal set of functions on . The goal is now Given an initial condition , find scalars such that  .  As an example to see how this is accomplished, let's compute . If exist so that , then we'd still have equality if we multiply both sides by and then integrate from to : . Interchanging integration and summation on the right side, we get Note that we used the orthogonality of this set of functions to get rid of the infinite sum. Now we can see that , and in general, .   "
 },
 {
-  "id": "fourier-series-intro-4-1",
+  "id": "fourier-series-intro-complete-4-1",
   "level": "2",
-  "url": "fourier-series-intro.html#fourier-series-intro-4-1",
+  "url": "fourier-series-intro-complete.html#fourier-series-intro-complete-4-1",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "Orthogonal Sets of Functions and Fourier Coefficients.",
-  "body": " Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.   "
+  "body": " Orthogonal Sets of Functions and Fourier Coefficients   The important examples of orthogonal sets are common solution sets to the PDEs we've seen. Their orthogonality is what allows us to   See the Fourier Series Desmos interactive from class for several examples.    solve for Fourier coefficients. Look through the several examples in Desmos and connect the integral expressions used for coefficients with the integral values we computed for these functions as orthogonal sets.   "
 },
 {
   "id": "sec-final-rev",
