@@ -89,9 +89,9 @@
                         <mrow> \amp= c_1 L/2 </mrow>
                     </md>
                     Note that we used the orthogonality of this set of functions to get rid of the infinite sum. Now we can see that
-                    <md>c_1 = \frac{2}{L} \int_0^L f(x)\sin\left(\frac{\pi}{L}x\right) </md>, and in general,
+                    <md>c_1 = \frac{2}{L} \int_0^L f(x)\sin\left(\frac{\pi}{L}x\right) \quad dx</md>, and in general,
                     <md>
-                        c_n =  \frac{2}{L} \int_0^L f(x)\sin\left(\frac{n\pi}{L}x\right)
+                        c_n =  \frac{2}{L} \int_0^L f(x)\sin\left(\frac{n\pi}{L}x\right) \quad dx
                     </md>.
                     
                     
