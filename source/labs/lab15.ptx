@@ -127,7 +127,7 @@
       <p>
 			Follow the steps below to solve <m>i\overline{h}\psi_t = -\frac{\overline{h}^2}{2}\psi_{xx}</m> for <m>x \in [0,2]</m>, <m>t \gt 0</m>, and
                     <md>
-                        \psi(0) = \psi(2)= 0
+                        \psi(0,t) = \psi(2,t)= 0
                     </md>,
                     <md>
                         \psi(x,0)= \frac{1}{\sqrt{2}}
